@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">秦PLUS栏位控制</string>
+    <string name="widget_name">秦PLUS 顶部/底部栏一键隐藏</string>
+</resources>

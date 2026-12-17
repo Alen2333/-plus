@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.byd.qinplus.barcontrol'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.byd.qinplus.barcontrol"
+        minSdk 26
+        targetSdk 29
+        versionCode 1
+        versionName "1.0.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // 零外部依赖，极致轻量，专为比亚迪 DiLink 3.0 车机优化
+}

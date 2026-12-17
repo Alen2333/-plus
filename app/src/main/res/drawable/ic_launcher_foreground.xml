@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 外框：模拟车机屏幕 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F7FAFC"
+        android:strokeWidth="4"
+        android:pathData="M24,30 L84,30 C86.2,30 88,31.8 88,34 L88,74 C88,76.2 86.2,78 84,78 L24,78 C21.8,78 20,76.2 20,74 L20,34 C20,31.8 21.8,30 24,30 Z" />
+    <!-- 顶部状态栏示意条 -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M26,35 L82,35 L82,41 L26,41 Z" />
+    <!-- 底部导航栏示意条 -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M26,67 L82,67 L82,73 L26,73 Z" />
+    <!-- 中间全屏展开箭头 -->
+    <path
+        android:fillColor="#F7FAFC"
+        android:pathData="M54,46 L61,52 L56.5,52 L56.5,56 L61,56 L54,62 L47,56 L51.5,56 L51.5,52 L47,52 Z" />
+</vector>
